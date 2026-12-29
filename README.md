@@ -1,27 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/profile-dark.svg" />
-  <img src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/profile-light.svg" width="100%" alt="Minu Baek · Safe reinforcement learning for industrial systems · Eco AI Lab, Hanbat National University" />
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/hero-dark-mobile.webp" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/hero-light-mobile.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/hero-dark.webp" />
+  <img src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/hero-light.webp" width="100%" alt="Minu Baek (백민우). Safe reinforcement learning for industrial systems. 3D drawing of a paper machine." />
 </picture>
-
-<p align="center">
-  <a href="https://scholar.google.com/citations?user=ATNX478AAAAJ&amp;hl=ko">Google Scholar</a> &nbsp; / &nbsp;
-  <a href="https://ecoailab.github.io/">Eco AI Lab</a> &nbsp; / &nbsp;
-  <a href="mailto:bmw5779@o365.hanbat.ac.kr">Email</a>
-</p>
-<p align="center">
-  <a href="#research">Research</a> &nbsp; · &nbsp;
-  <a href="#publications">Publications</a> &nbsp; · &nbsp;
-  <a href="#recognition">Recognition</a> &nbsp; · &nbsp;
-  <a href="#projects">Projects</a>
-</p>
-
-## Research
 
 I study **when reinforcement learning can be trusted in industrial control**. My work connects safe policies, physics-grounded digital twins, and uncertainty-aware decisions.
 
-국립한밭대학교 소프트웨어융합대학원 컴퓨터공학과 석사과정 · [Eco AI Lab](https://ecoailab.github.io/)
-
-`Safe & Offline RL` &nbsp; `Digital Twins` &nbsp; `Uncertainty Quantification` &nbsp; `Robotics`
+M.S. student at [Eco AI Lab](https://ecoailab.github.io/), Hanbat National University (국립한밭대학교 컴퓨터공학과 석사과정)<br />
+[Homepage](https://dovi0129.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=ATNX478AAAAJ&hl=ko) · [bmw5779@o365.hanbat.ac.kr](mailto:bmw5779@o365.hanbat.ac.kr)
 
 <details>
 <summary>More about my research</summary>
@@ -39,44 +26,50 @@ My research centers on **safe and trustworthy reinforcement learning for industr
 
 </details>
 
-## Publications
+## Selected papers
 
-- **Carbon-Conformal Manufacturing: Conformal Prediction-Guided Carbon Emission Optimization in Paper-Mill Energy Systems**    
-*Applied Energy, Vol. 421, Art. no. 128200, 2026* · [DOI](https://doi.org/10.1016/j.apenergy.2026.128200)
+<p>
+<a href="https://github.com/dovi0129/tw-typed-nulls"><img align="left" width="32%" src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/paper-connectome.webp" alt="3D drawing of the 11-neuron tap-withdrawal circuit" /></a>
+<b>Does Connectome Wiring Help a Recurrent Controller? A Test Against Typed Degree-Preserving Nulls</b><br />
+<i>AAAI-27 Student Abstract and Poster Program</i> · <a href="https://github.com/dovi0129/tw-typed-nulls">Edge lists</a><br />
+<b>Minu Baek</b>, Gihun Gil, Yeojin Jang, Beomdo Park, Junseong Park, Sangkeum Lee
+</p>
+<br clear="left" />
 
-<details>
-<summary>Authors</summary>
+<p>
+<a href="https://www.ijcai.org/proceedings/2026/718"><img align="left" width="32%" src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/paper-deploy-rl.webp" alt="3D surface with a highlighted safe operating region" /></a>
+<b>DEPLOY-RL: Active Boundary Discovery and Conservative Certification for Deployable Reinforcement Learning in Safety-Critical Continuous Processes</b><br />
+<i>IJCAI-ECAI 2026, AI4Tech Special Track</i> · <a href="https://www.ijcai.org/proceedings/2026/718">Proceedings</a><br />
+Yeojin Jang, <b>Minu Baek</b>, Gihun Gil, Minsung Jung, Beomdo Park, Woohyeon Kwon, Hyeonseok Jang, Junseong Park, Neha Sengar, Andres Saurez, Sangkeum Lee
+</p>
+<br clear="left" />
 
-Gihun Gil, **Minu Baek**, Jio Yoo, Seoyoung Lee, Yeojin Jang, Yoonmee Doh, Jinyoung Choi, Sangkeum Lee
+<p>
+<a href="https://sites.google.com/view/udmkdd26/home"><img align="left" width="32%" src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/paper-tail-risk.webp" alt="3D histogram with highlighted tails" /></a>
+<b>Less Can Be Safer: Tail-Risk Reduction via Capacity-Constrained Policies in Industrial Reinforcement Learning</b><br />
+<i>KDD 2026, UDM Workshop, oral presentation</i> · <a href="https://sites.google.com/view/udmkdd26/home">Program</a><br />
+<b>Minu Baek</b>, Gihun Gil, Yeojin Jang, Byounghoon Son, Beomdo Park, Minsung Jung, Junseong Park, Hyeonseok Jang, Sangkeum Lee
+</p>
+<br clear="left" />
 
-</details>
+<p>
+<a href="https://doi.org/10.1016/j.apenergy.2026.128200"><img align="left" width="32%" src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/paper-carbon.webp" alt="3D drawing of the dryer section of a paper machine" /></a>
+<b>Carbon-Conformal Manufacturing: Conformal Prediction-Guided Carbon Emission Optimization in Paper-Mill Energy Systems</b><br />
+<i>Applied Energy, Vol. 421, 128200, 2026</i> · <a href="https://doi.org/10.1016/j.apenergy.2026.128200">DOI</a><br />
+Gihun Gil, <b>Minu Baek</b>, Jio Yoo, Seoyoung Lee, Yeojin Jang, Yoonmee Doh, Jinyoung Choi, Sangkeum Lee
+</p>
+<br clear="left" />
 
-- **Multi-Stage Reinforcement Learning for Robust Charging of Quantum Batteries (Student Abstract)**    
-*AAAI 2026 Student Abstract* · [DOI](https://doi.org/10.1609/aaai.v40i48.42264)
-
-<details>
-<summary>Authors</summary>
-
-Beomdo Park, Hyeonseok Jang, Junseong Park, **Minu Baek**, Gihun Gil, Minsung Jung, Woohyeon Kwon, Harin Jang, Yeojin Jang, Hoon Jeong, Taewook Heo and Sangkeum Lee
-
-</details>
-
-- **DEPLOY-RL: Active Boundary Discovery and Conservative Certification for Deployable Reinforcement Learning in Safety-Critical Continuous Processes**    
-*IJCAI-ECAI 2026, AI4Tech Special Track* · [Proceedings](https://www.ijcai.org/proceedings/2026/718)
-
-<details>
-<summary>Authors</summary>
-
-Yeojin Jang, **Minu Baek**, Gihun Gil, Minsung Jung, Beomdo Park, Woohyeon Kwon, Hyeonseok Jang, Junseong Park, Neha Sengar, Andres Saurez, Sangkeum Lee
-
-</details>
+<p>
+<a href="https://doi.org/10.1609/aaai.v40i48.42264"><img align="left" width="32%" src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/paper-quantum-battery.webp" alt="3D drawing of quantum battery cells charging in an optical cavity" /></a>
+<b>Multi-Stage Reinforcement Learning for Robust Charging of Quantum Batteries</b><br />
+<i>AAAI 2026 Student Abstract</i> · <a href="https://doi.org/10.1609/aaai.v40i48.42264">DOI</a><br />
+Beomdo Park, Hyeonseok Jang, Junseong Park, <b>Minu Baek</b>, Gihun Gil, Minsung Jung, Woohyeon Kwon, Harin Jang, Yeojin Jang, Hoon Jeong, Taewook Heo, Sangkeum Lee
+</p>
+<br clear="left" />
 
 <details>
 <summary><b>International workshops</b> · KDD & IJCAI</summary>
-
-- **Less Can Be Safer: Tail-Risk Reduction via Capacity-Constrained Policies in Industrial Reinforcement Learning**  
-  **Minu Baek**, Gihun Gil, Yeojin Jang, Byounghoon Son, Beomdo Park, Minsung Jung, Junseong Park, Hyeonseok Jang and Sangkeum Lee  
-  *UDM Workshop @ KDD 2026 · Oral Presentation* · [Program](https://sites.google.com/view/udmkdd26/home)
 
 - **LLM Priors for Sample-Efficient Industrial Control in Digital-Twin Simulation**  
   Gihun Gil, **Minu Baek**, Yeojin Jang, Byounghoon Son, Junseong Park, Beomdo Park, Hyeonseok Jang, Minsung Jung and Sangkeum Lee  
@@ -145,7 +138,22 @@ Yeojin Jang, **Minu Baek**, Gihun Gil, Minsung Jung, Beomdo Park, Woohyeon Kwon,
 
 </details>
 
-## Recognition
+## Projects
+
+<p>
+<a href="https://dovi0129.github.io/BatteryAgingFM/"><img width="272" src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/project-battery.webp" alt="BatteryAgingFM: battery aging forecasts that run in the browser" /></a>
+<a href="https://github.com/dovi0129/research-compass"><img width="272" src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/project-compass.webp" alt="Research Compass: semantic search over funded research projects" /></a>
+<a href="https://github.com/dovi0129/deskpet"><img width="272" src="https://raw.githubusercontent.com/dovi0129/dovi0129/main/assets/project-deskpet.webp" alt="DeskPet: an ASCII cat for the Windows desktop" /></a>
+</p>
+
+- **[BatteryAgingFM](https://dovi0129.github.io/BatteryAgingFM/)** compares how two charging schedules age the same lithium-ion battery. [Code](https://github.com/dovi0129/BatteryAgingFM)
+- **[Research Compass](https://github.com/dovi0129/research-compass)** finds funded research projects close in meaning to a one-sentence topic, fully offline.
+- **[DeskPet](https://github.com/dovi0129/deskpet)** is a desktop cat whose mood follows CPU, GPU, temperature, and battery.
+- **[Yuseong Parking](https://github.com/dovi0129/yuseong-parking)** plans patrol routes from repeated illegal-parking reports.
+- **Strawberry harvesting robot** (capstone 2025) covers [detection](https://github.com/dovi0129/strawberry-detection), [arm and gripper control](https://github.com/dovi0129/strawberry-harvest-ai), and the [runtime bridge](https://github.com/dovi0129/harvest-runtime-bridge) on Indy7, OpenMANIPULATOR-X, Jetson Orin Nano, and RealSense.
+- **PaperRL** and an **industrial monitoring assistant** (React, FastAPI, RAG) support papermaking process control. Code is private.
+
+## Awards
 
 - **2026** · [KICS 하계 우수논문상(포스터)](https://conf.kics.or.kr/2026f/supportInform#best)
 - **2026.09.21** · 공공데이터 활용 공모전 우수상
@@ -176,41 +184,6 @@ Yeojin Jang, **Minu Baek**, Gihun Gil, Minsung Jung, Beomdo Park, Woohyeon Kwon,
 
 </details>
 
-## Projects
+## Tools
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>PaperRL</h3>
-<p>Hybrid digital twins and reinforcement learning for autonomous papermaking process control.</p>
-<sub>INDUSTRIAL CONTROL · DIGITAL TWINS</sub>
-</td>
-<td width="50%" valign="top">
-<h3>Industrial Monitoring Assistant</h3>
-<p>Operator support for document retrieval, real-time Q&amp;A, and process monitoring.</p>
-<sub>REACT · FASTAPI · RAG</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Strawberry Detection &amp; Harvesting</h3>
-<p>Vision-based ripeness estimation and a robotic harvesting pipeline for smart agriculture.</p>
-<sub>COMPUTER VISION · ROBOTICS</sub>
-</td>
-<td width="50%" valign="top">
-<h3>Robot Control Stack</h3>
-<p>Indy7 and OpenMANIPULATOR-X integration with Jetson Orin Nano and RealSense.</p>
-<sub>ROS · JETSON · REALSENSE</sub>
-</td>
-</tr>
-</table>
-
-## Toolbox
-
-**Learning** · Python, PyTorch, Gymnasium, Stable-Baselines3, d3rlpy, scikit-learn, XGBoost, LightGBM  
-**Data** · NumPy, Pandas, Matplotlib, Plotly  
-**Systems** · ROS, NVIDIA CUDA, Jetson, Intel RealSense, Git
-
----
-
-<p align="center"><a href="mailto:bmw5779@o365.hanbat.ac.kr">bmw5779@o365.hanbat.ac.kr</a> &nbsp; · &nbsp; Daejeon, Republic of Korea</p>
+Python, PyTorch, Gymnasium, Stable-Baselines3, d3rlpy, scikit-learn, XGBoost, LightGBM, NumPy, Pandas, Matplotlib, Plotly, ROS, CUDA, Jetson, RealSense, Git
